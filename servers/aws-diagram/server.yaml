@@ -12,7 +12,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/3299148?v=4
 source:
   project: https://github.com/awslabs/mcp
-  commit: 8f8460d377c692b27764daf20dfc3510706f98ca
+  commit: b4e94a766565d9084bfd08be312be4329a1c8ce6
   directory: src/aws-diagram-mcp-server
 run:
   volumes:
